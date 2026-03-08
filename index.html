@@ -1,0 +1,481 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Wash & Reflect Mobile Detailing - Savannah, GA</title>
+    <link href="https://fonts.googleapis.com/css2?family=Black+Han+Sans&family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'DM Sans', sans-serif;
+            color: #1a1a1a;
+            line-height: 1.6;
+            background-color: #f8f9fa;
+        }
+
+        .demo-banner {
+            background-color: #ff6b35;
+            color: white;
+            text-align: center;
+            padding: 12px 20px;
+            font-size: 14px;
+            font-weight: 600;
+        }
+
+        .demo-banner a {
+            color: white;
+            text-decoration: underline;
+        }
+
+        header {
+            background: white;
+            padding: 15px 0;
+            position: sticky;
+            top: 0;
+            z-index: 100;
+            box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+        }
+
+        .header-container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .logo {
+            font-family: 'Black Han Sans', sans-serif;
+            font-size: 22px;
+            font-weight: 900;
+            color: #0057b8;
+            letter-spacing: -1px;
+        }
+
+        nav a {
+            color: #0057b8;
+            text-decoration: none;
+            margin-left: 30px;
+            font-weight: 500;
+            font-size: 14px;
+            transition: color 0.3s ease;
+        }
+
+        nav a:hover {
+            color: #00aaff;
+        }
+
+        .hero {
+            background: linear-gradient(135deg, #0057b8 0%, #003d7a 100%);
+            color: white;
+            padding: 80px 20px;
+            text-align: center;
+        }
+
+        .hero-container {
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        .hero h1 {
+            font-family: 'Black Han Sans', sans-serif;
+            font-size: 56px;
+            font-weight: 900;
+            margin-bottom: 20px;
+            letter-spacing: -2px;
+        }
+
+        .hero p {
+            font-size: 18px;
+            margin-bottom: 30px;
+            opacity: 0.95;
+        }
+
+        .cta-button {
+            background-color: #00aaff;
+            color: white;
+            padding: 16px 40px;
+            border: none;
+            border-radius: 4px;
+            font-size: 16px;
+            font-weight: 600;
+            cursor: pointer;
+            transition: background-color 0.3s ease;
+            text-decoration: none;
+            display: inline-block;
+        }
+
+        .cta-button:hover {
+            background-color: #0095d8;
+        }
+
+        .trust-bar {
+            background-color: white;
+            padding: 30px 20px;
+            text-align: center;
+            border-bottom: 1px solid #e0e0e0;
+        }
+
+        .trust-bar-container {
+            max-width: 1200px;
+            margin: 0 auto;
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 30px;
+        }
+
+        .trust-item {
+            font-size: 14px;
+            font-weight: 600;
+            color: #0057b8;
+        }
+
+        .trust-item-label {
+            display: block;
+            color: #666;
+            font-size: 12px;
+            font-weight: 500;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            margin-top: 8px;
+        }
+
+        section {
+            padding: 60px 20px;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        section h2 {
+            font-family: 'Black Han Sans', sans-serif;
+            font-size: 42px;
+            font-weight: 900;
+            margin-bottom: 40px;
+            text-align: center;
+            color: #0057b8;
+            letter-spacing: -1px;
+        }
+
+        .packages {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 30px;
+            margin-bottom: 40px;
+        }
+
+        .package-card {
+            background: white;
+            padding: 30px;
+            border-radius: 8px;
+            border-left: 4px solid #0057b8;
+            box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+
+        .package-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 8px 20px rgba(0, 0, 0, 0.12);
+        }
+
+        .package-card h3 {
+            font-size: 20px;
+            margin-bottom: 15px;
+            color: #0057b8;
+        }
+
+        .package-price {
+            font-family: 'Black Han Sans', sans-serif;
+            font-size: 32px;
+            font-weight: 900;
+            color: #0057b8;
+            margin-bottom: 15px;
+        }
+
+        .package-card ul {
+            list-style: none;
+            margin-bottom: 20px;
+        }
+
+        .package-card li {
+            padding: 8px 0;
+            border-bottom: 1px solid #f0f0f0;
+            font-size: 14px;
+            color: #666;
+        }
+
+        .services-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 25px;
+        }
+
+        .service-item {
+            background: white;
+            padding: 25px;
+            border-radius: 8px;
+            text-align: center;
+            box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+        }
+
+        .service-item h3 {
+            font-size: 18px;
+            color: #0057b8;
+            margin-bottom: 10px;
+        }
+
+        .service-item p {
+            font-size: 14px;
+            color: #666;
+        }
+
+        .steps {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 30px;
+            text-align: center;
+        }
+
+        .step-item {
+            padding: 30px 20px;
+        }
+
+        .step-number {
+            font-family: 'Black Han Sans', sans-serif;
+            font-size: 48px;
+            font-weight: 900;
+            color: #00aaff;
+            margin-bottom: 15px;
+        }
+
+        .step-item h3 {
+            font-size: 18px;
+            color: #0057b8;
+            margin-bottom: 10px;
+        }
+
+        .step-item p {
+            color: #666;
+            font-size: 14px;
+        }
+
+        .contact-section {
+            background: linear-gradient(135deg, #0057b8 0%, #003d7a 100%);
+            color: white;
+            padding: 60px 20px;
+            text-align: center;
+        }
+
+        .contact-section h2 {
+            color: white;
+            margin-bottom: 30px;
+        }
+
+        .contact-info {
+            max-width: 600px;
+            margin: 0 auto;
+        }
+
+        .contact-item {
+            margin-bottom: 20px;
+            font-size: 16px;
+        }
+
+        .contact-item a {
+            color: #00aaff;
+            text-decoration: none;
+            font-weight: 600;
+        }
+
+        .contact-item a:hover {
+            text-decoration: underline;
+        }
+
+        footer {
+            background: #1a1a1a;
+            color: #999;
+            text-align: center;
+            padding: 30px 20px;
+            font-size: 12px;
+        }
+
+        @media (max-width: 768px) {
+            .hero h1 {
+                font-size: 36px;
+            }
+
+            nav {
+                display: none;
+            }
+
+            .trust-bar-container {
+                grid-template-columns: 1fr;
+                gap: 20px;
+            }
+
+            section h2 {
+                font-size: 28px;
+            }
+
+            .packages, .services-grid, .steps {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="demo-banner">
+        🚗 WEBSITE PREVIEW — Claim your site for $149 | Contact <a href="mailto:morgan@skystonedigital.com">morgan@skystonedigital.com</a>
+    </div>
+
+    <header>
+        <div class="header-container">
+            <div class="logo">WASH & REFLECT</div>
+            <nav>
+                <a href="#packages">Packages</a>
+                <a href="#services">Services</a>
+                <a href="#how">How It Works</a>
+                <a href="#contact">Contact</a>
+            </nav>
+        </div>
+    </header>
+
+    <section class="hero">
+        <div class="hero-container">
+            <h1>YOUR CAR, SHOWROOM CLEAN.</h1>
+            <p>Professional mobile detailing brought to your driveway in Savannah</p>
+            <button class="cta-button">Book Now</button>
+        </div>
+    </section>
+
+    <div class="trust-bar">
+        <div class="trust-bar-container">
+            <div class="trust-item">
+                100% Mobile
+                <span class="trust-item-label">We Come To You</span>
+            </div>
+            <div class="trust-item">
+                5★ Rated
+                <span class="trust-item-label">Top Reviews</span>
+            </div>
+            <div class="trust-item">
+                Same Day
+                <span class="trust-item-label">Quick Service</span>
+            </div>
+            <div class="trust-item">
+                0 Drop-Off Required
+                <span class="trust-item-label">Stay Home</span>
+            </div>
+        </div>
+    </div>
+
+    <section id="packages">
+        <h2>Packages</h2>
+        <div class="packages">
+            <div class="package-card">
+                <h3>Basic Wash</h3>
+                <div class="package-price">$75</div>
+                <ul>
+                    <li>Exterior wash & rinse</li>
+                    <li>Tire shine</li>
+                    <li>Window cleaning</li>
+                    <li>Interior vacuum</li>
+                </ul>
+                <button class="cta-button" style="width: 100%;">Select Package</button>
+            </div>
+            <div class="package-card">
+                <h3>Full Detail</h3>
+                <div class="package-price">$150</div>
+                <ul>
+                    <li>Complete exterior detail</li>
+                    <li>Interior deep clean</li>
+                    <li>Dashboard & trim dressing</li>
+                    <li>Stain treatment</li>
+                    <li>Floor mats cleaned</li>
+                </ul>
+                <button class="cta-button" style="width: 100%;">Select Package</button>
+            </div>
+            <div class="package-card">
+                <h3>Ceramic Coat</h3>
+                <div class="package-price">$350</div>
+                <ul>
+                    <li>Full detail included</li>
+                    <li>Professional ceramic coating</li>
+                    <li>2-year protection</li>
+                    <li>Enhanced gloss & shine</li>
+                    <li>Water beading guarantee</li>
+                </ul>
+                <button class="cta-button" style="width: 100%;">Select Package</button>
+            </div>
+        </div>
+    </section>
+
+    <section id="services">
+        <h2>Vehicle Services</h2>
+        <div class="services-grid">
+            <div class="service-item">
+                <h3>Cars</h3>
+                <p>Professional detailing for sedans, coupes, and hatchbacks of all makes and models</p>
+            </div>
+            <div class="service-item">
+                <h3>SUVs</h3>
+                <p>Specialized care for larger vehicles with attention to every surface</p>
+            </div>
+            <div class="service-item">
+                <h3>Vans</h3>
+                <p>Complete detailing for family vans and commercial vehicles</p>
+            </div>
+            <div class="service-item">
+                <h3>Fleet</h3>
+                <p>Bulk discounts and consistent maintenance for business fleets</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="how">
+        <h2>How It Works</h2>
+        <div class="steps">
+            <div class="step-item">
+                <div class="step-number">1</div>
+                <h3>Book</h3>
+                <p>Schedule your appointment online in just 2 minutes</p>
+            </div>
+            <div class="step-item">
+                <div class="step-number">2</div>
+                <h3>We Come to You</h3>
+                <p>We arrive with professional equipment and supplies</p>
+            </div>
+            <div class="step-item">
+                <div class="step-number">3</div>
+                <h3>Drive Clean</h3>
+                <p>Leave with a spotless, protected vehicle</p>
+            </div>
+        </div>
+    </section>
+
+    <section class="contact-section" id="contact">
+        <h2>Ready for Showroom Clean?</h2>
+        <div class="contact-info">
+            <div class="contact-item">
+                <strong>Email:</strong> <a href="mailto:glen.mordecai@gmail.com">glen.mordecai@gmail.com</a>
+            </div>
+            <div class="contact-item">
+                <strong>Service Area:</strong> Savannah, GA
+            </div>
+            <div class="contact-item" style="margin-top: 30px;">
+                <button class="cta-button">Book Your Appointment</button>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy; 2024 Wash & Reflect Mobile Detailing. All rights reserved.</p>
+    </footer>
+</body>
+</html>
